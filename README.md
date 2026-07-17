@@ -1,18 +1,15 @@
-# 2026 國能馬來西亞員旅｜Sprint 4
+# 2026 國能馬來西亞員旅 PWA｜旅行資訊版
 
-本版本保留 Sprint 1–3，並新增旅遊紀錄功能：
+本版保留 Sprint 1–4 全部功能，新增「旅行資訊」頁：
 
-- 勾選式打包清單（中越文介面）
-- MYR／TWD 花費紀錄與自動加總
-- 本機旅遊相簿（照片不會上傳 GitHub）
-- 我的旅程摘要
-- JSON 資料備份
-- 已依需求取消「日記」功能
+- 中越文出發流程插畫式說明
+- 星宇航空行李提醒
+- 馬來西亞天氣與穿搭
+- 可自行調整匯率的換算工具
+- SIM／eSIM／Wi-Fi 使用方式
+- 當地安全與禮儀提醒
+- 中文／越南文／英文常用會話搜尋與複製
 
 ## GitHub Pages 更新
 
-將本資料夾內全部檔案覆蓋到 `Travel-Companion` Repository 根目錄，再使用 GitHub Desktop：
-
-1. Commit to main
-2. Push origin
-3. 等待 GitHub Pages 更新
+將本資料夾內全部檔案覆蓋到 `Travel-Companion` Repository 根目錄，使用 GitHub Desktop Commit 後 Push。
