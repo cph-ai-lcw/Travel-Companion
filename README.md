@@ -1,20 +1,18 @@
-# 2026 國能馬來西亞員旅 PWA — Sprint 3
+# 2026 國能馬來西亞員旅｜Sprint 4
 
-本版承接 Sprint 2，新增「旅遊攻略」功能。
+本版本保留 Sprint 1–3，並新增旅遊紀錄功能：
 
-## 新增內容
+- 勾選式打包清單（中越文介面）
+- MYR／TWD 花費紀錄與自動加總
+- 本機旅遊相簿（照片不會上傳 GitHub）
+- 我的旅程摘要
+- JSON 資料備份
+- 已依需求取消「日記」功能
 
-- 美食、伴手禮、衣鞋童裝、夜市分類
-- 攻略搜尋
-- 購物中心橫向卡片
-- Google Maps 導航
-- 價格區間與建議購買日
-- 本機收藏清單
-- 繁體中文／越南文切換
-- PWA 離線快取版本更新
+## GitHub Pages 更新
 
-## 部署
+將本資料夾內全部檔案覆蓋到 `Travel-Companion` Repository 根目錄，再使用 GitHub Desktop：
 
-將本資料夾內全部檔案覆蓋到 GitHub Repository 根目錄，使用 GitHub Desktop 執行 Commit 與 Push。
-
-網站入口必須是根目錄的 `index.html`。
+1. Commit to main
+2. Push origin
+3. 等待 GitHub Pages 更新
