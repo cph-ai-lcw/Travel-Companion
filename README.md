@@ -1,21 +1,20 @@
-# 2026 國能馬來西亞員旅 PWA — Sprint 2 旅遊工具版
+# 2026 國能馬來西亞員旅 PWA — Sprint 3
 
-## 本版新增
-- 最新公告集中頁
-- 房間／機位姓名快速查詢
-- 個人房間與機位頁
-- 兩間飯店地址、電話、地圖
-- 馬來西亞緊急服務一鍵撥號
-- 本機公告編輯與儲存
+本版承接 Sprint 2，新增「旅遊攻略」功能。
+
+## 新增內容
+
+- 美食、伴手禮、衣鞋童裝、夜市分類
+- 攻略搜尋
+- 購物中心橫向卡片
+- Google Maps 導航
+- 價格區間與建議購買日
+- 本機收藏清單
 - 繁體中文／越南文切換
-- PWA 與離線快取
+- PWA 離線快取版本更新
 
-## GitHub Pages 更新
-將本資料夾內所有檔案覆蓋到 `Travel-Companion` Repository 根目錄，使用 GitHub Desktop：
+## 部署
 
-1. Commit to main
-2. Push origin
-3. 等待 GitHub Pages 約 1–5 分鐘更新
+將本資料夾內全部檔案覆蓋到 GitHub Repository 根目錄，使用 GitHub Desktop 執行 Commit 與 Push。
 
-## 注意
-「公司／領隊聯絡電話」目前標示待更新，取得正式電話後再填入。公告編輯只儲存在單一手機，不會同步給其他團員。
+網站入口必須是根目錄的 `index.html`。
