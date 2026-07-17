@@ -1,0 +1,28 @@
+{
+  "app": {"name":"Travel Companion Enterprise Pro","version":"1.0.0","company":"國能國際 AMT"},
+  "trip": {"id":"malaysia-2026","title":"2026 馬來西亞員工旅遊","start":"2026-09-20","end":"2026-09-24","days":5,"travelers":32,"currencyRate":7.2},
+  "flights":[{"type":"去程","no":"JX725","from":"TPE 11:15","to":"KUL 16:10"},{"type":"回程","no":"JX726","from":"KUL 17:20","to":"TPE 22:15"}],
+  "itinerary":[
+    {"day":1,"date":"2026-09-20","events":[{"time":"07:30","title":"公司集合出發","place":"AMT"},{"time":"11:15","title":"搭乘 JX725","place":"桃園機場"},{"time":"18:30","title":"入住大紅花渡假村","place":"Port Dickson"}]},
+    {"day":2,"date":"2026-09-21","events":[{"time":"08:00","title":"飯店早餐","place":"Lexis Hibiscus"},{"time":"10:00","title":"渡假村自由活動","place":"Port Dickson"},{"time":"18:30","title":"團體晚餐","place":"市區餐廳"}]},
+    {"day":3,"date":"2026-09-22","events":[{"time":"09:00","title":"前往吉隆坡","place":"Kuala Lumpur"},{"time":"14:00","title":"雙子星塔與市區景點","place":"KLCC"},{"time":"18:00","title":"亞羅街自由用餐","place":"Jalan Alor"}]},
+    {"day":4,"date":"2026-09-23","events":[{"time":"09:30","title":"市區觀光","place":"Kuala Lumpur"},{"time":"14:30","title":"雙威偉樂城購物","place":"Sunway Velocity"},{"time":"19:00","title":"自由活動","place":"飯店周邊"}]},
+    {"day":5,"date":"2026-09-24","events":[{"time":"08:30","title":"退房與行李確認","place":"Sunway Velocity Hotel"},{"time":"12:00","title":"機場與 Outlet","place":"Mitsui Outlet Park"},{"time":"17:20","title":"搭乘 JX726 回台","place":"KUL"}]}
+  ],
+  "explore":[
+    {"type":"景點","name":"雙子星塔","area":"KLCC","tags":["地標","拍照"],"map":"https://www.google.com/maps/search/?api=1&query=Petronas+Twin+Towers"},
+    {"type":"美食","name":"亞羅街夜市","area":"Bukit Bintang","tags":["沙嗲","雞翅"],"map":"https://www.google.com/maps/search/?api=1&query=Jalan+Alor"},
+    {"type":"伴手禮","name":"Beryl's 巧克力","area":"Sunway Velocity","tags":["送禮","巧克力"],"map":"https://www.google.com/maps/search/?api=1&query=Beryl's+Malaysia"},
+    {"type":"伴手禮","name":"Fipper 拖鞋","area":"Shopping Mall","tags":["鞋服","馬來西亞品牌"],"map":"https://www.google.com/maps/search/?api=1&query=Fipper+Malaysia"}
+  ],
+  "members":[
+    {"id":"M001","name":"團員 01","room":"L-101","seat":"20A","meal":"一般","status":"pending"},
+    {"id":"M002","name":"團員 02","room":"L-101","seat":"20B","meal":"一般","status":"pending"},
+    {"id":"M003","name":"團員 03","room":"L-102","seat":"21A","meal":"素食","status":"pending"},
+    {"id":"M004","name":"團員 04","room":"L-102","seat":"21B","meal":"一般","status":"pending"},
+    {"id":"M005","name":"團員 05","room":"S-801","seat":"22A","meal":"一般","status":"pending"},
+    {"id":"M006","name":"團員 06","room":"S-801","seat":"22B","meal":"一般","status":"pending"}
+  ],
+  "announcements":[{"id":"A1","time":"18:20","title":"Lobby 集合","level":"normal"}],
+  "emergency":[{"name":"馬來西亞緊急服務","phone":"999"},{"name":"旅遊領隊","phone":"+886900000000"},{"name":"台北駐馬來西亞經濟文化辦事處","phone":"+60321614439"}]
+}
